@@ -1,0 +1,36 @@
+.chart-title {
+    -fx-text-fill: #4a5568;
+    -fx-font-size: 16.0px;
+    -fx-font-weight: bold;
+}
+
+.axis-label {
+    -fx-text-fill: #4a5568;
+}
+
+.chart-plot-background {
+    -fx-background-color: transparent;
+}
+
+.chart-vertical-grid-lines {
+    -fx-stroke: #e2e8f0;
+}
+
+.chart-horizontal-grid-lines {
+    -fx-stroke: #e2e8f0;
+}
+
+.default-color0.chart-series-line {
+    -fx-stroke: #4a6baf;
+    -fx-stroke-width: 2.0px;
+}
+
+
+.chart-legend {
+    -fx-background-color: #f5f7fa;
+    -fx-padding: 10.0px;
+}
+
+.chart-legend-item {
+    -fx-text-fill: #4a5568;
+}
